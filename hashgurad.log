@@ -1,0 +1,13 @@
+2026-04-20 18:57:05 [INFO] Baseline created for E:\Abertay University\Hashguard\test_directory — 3 files recorded.
+2026-04-20 18:57:58 [INFO] Monitor scan complete — no changes detected.
+2026-04-20 18:59:55 [WARNING] MODIFIED: file1.txt
+2026-04-20 18:59:55 [INFO] Monitor scan complete — 1 change(s) detected.
+2026-04-21 13:12:45 [WARNING] MODIFIED: file1.txt
+2026-04-21 13:12:45 [INFO] Monitor scan complete — 1 change(s) detected.
+2026-04-21 13:14:05 [WARNING] MODIFIED: file1.txt
+2026-04-21 13:14:05 [WARNING] ADDED: file4.txt
+2026-04-21 13:14:05 [INFO] Monitor scan complete — 2 change(s) detected.
+2026-04-21 13:14:42 [WARNING] MODIFIED: file1.txt
+2026-04-21 13:14:42 [WARNING] ADDED: file4.txt
+2026-04-21 13:14:42 [WARNING] DELETED: file2.txt
+2026-04-21 13:14:42 [INFO] Monitor scan complete — 3 change(s) detected.
